@@ -42,23 +42,27 @@ An end-to-end **Data Engineering, Machine Learning, GenAI Agent, and Business In
 
 ---
 
-## 📸 Dashboard & AI Agent Previews
+## 📸 Dashboard, Data Model & AI Agent Previews
 
-### 1. Executive Overview
-![Executive Overview](screenshots/page1_executive_overview.png)
+### 1. Cloud Star Schema Data Model (PostgreSQL)
+![Data Model](screenshots/MODEL.jpg)
 
-### 2. Merchants & Channels Operations (Gateway Outage Detection)
-![Merchants & Channels](screenshots/page2_merchants_channels.png)
+### 2. Executive Overview
+![Executive Overview](screenshots/page1_executive_overview.png.jpg)
 
-### 3. Fraud & Risk Intelligence & Automated AI Alert
-![Fraud & Risk Intelligence](screenshots/page3_fraud_risk.png)
+### 3. Merchants & Channels Operations (Gateway Outage Detection)
+![Merchants & Channels](screenshots/page2_merchants_channels.png.jpg)
 
-### 4. GenAI Risk & Text-to-SQL Agent Output
-![AI Agent Output](screenshots/ai_agent_output.png)
+### 4. Fraud & Risk Intelligence & Automated AI Alert
+![Fraud & Risk Intelligence](screenshots/page3_fraud_risk.png.jpg)
 
----
-
-## 🚀 How to Run the Project
+### 5. GenAI Risk & Text-to-SQL Agent Output
+![AI Agent Output](screenshots/ai_agent_output.png.jpg)
+ng)
+  
+  ---
+  
+  ## 🚀 How to Run the Project
 
 1. **Database Setup:** Create a PostgreSQL instance (e.g., Supabase) and configure your connection URI.
 2. **Data Pipeline & ML Scoring:** Open `Fintech_Pipeline_ML_Agent.ipynb` in Google Colab or Jupyter Notebook, add your DB credentials and Gemini API key, and run all cells to generate the Star Schema, train the fraud model, and execute the AI Agent.
