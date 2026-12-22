@@ -58,7 +58,7 @@ An end-to-end **Data Engineering, Machine Learning, GenAI Agent, and Business In
 
 ### 5. GenAI Risk & Text-to-SQL Agent Output
 ![AI Agent Output](screenshots/ai_agent_output.png.jpg)
-ng)
+
   
   ---
   
